@@ -1,10 +1,17 @@
 # صفحات گیت‌هاب من
 
 الف) بازی مین
+
 https://superjavad14-spec.github.io/Min-plus
 
+____________________________________________
+
 ب) بازی زوارالزهرا
+
 https://superjavad14-spec.github.io/Zovvar-game
 
+___________________________________________
+
 پ)بازی جدول مندلیف
-Soon...
+
+https://superjavad14-spec.github.io/Mandaliof-chart/
